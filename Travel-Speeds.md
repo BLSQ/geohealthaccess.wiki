@@ -48,3 +48,20 @@ Table: Base travel speeds of each road type (highest value takes precedence).
 | `smoothness=very_horrible` |              |
 
 Table: Additional road quality information (lowest value takes precedence).
+
+## Land cover
+
+| Land Cover               | Base Speed |
+|--------------------------|:----------:|
+| Forests                  |            |
+| Shrubland                |            |
+| Herbaceous vegetation    |            |
+| Moss & Lichen            |            |
+| Bare / Sparse vegetation |            |
+| Cropland                 |            |
+| Built-up                 |            |
+| Snow & ice               |            |
+| Seasonnal inland water   | 0 km/h     |
+| Permanent inland water   | 0 km/h     |
+
+Table: Travel speed by foot depending on land cover.
