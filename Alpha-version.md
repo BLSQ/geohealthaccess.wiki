@@ -1,9 +1,9 @@
 ## Automated data acquisition
 
 1. Download OSM data from [geofabrik.de](https://www.geofabrik.de/) for a given country, i.e. roads, paths, and transport-related points of interest (train & bus stations).
-2. Download Land Cover data from [Global Land Cover](https://lcviewer.vito.be/). NB: Data may be downloaded per tile (e.g. 13 tiles are needed to cover Africa). A script is provided by the authors for automatic downloading ([see here](https://global-surface-water.appspot.com/download)).
+2. Download Land Cover data from [Global Land Cover](https://lcviewer.vito.be/). NB: Data may be downloaded per tile (e.g. 13 tiles are needed to cover Africa).
 3. Download topographic data from SRTM. NB: The python module [elevation](https://pypi.org/project/elevation/) can be used to automatically download SRTM data for a given area of interest.
-4. Download water data from [Global Surface Water Explorer](https://global-surface-water.appspot.com/).
+4. Download water data from [Global Surface Water Explorer](https://global-surface-water.appspot.com/). A script is provided by the authors for automatic downloading ([see here](https://global-surface-water.appspot.com/download)).
 5. Get health facilities from Bluesquare.
 
 ## Preprocessing of OSM data
