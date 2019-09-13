@@ -3,6 +3,9 @@
 | Path | Description | Type | Res. |
 |------|-------------|:----:|-----:|
 | `data/input/srtm/*.tif` | SRTM tiles | | 30 m |
+| `data/input/gsf/*.tif` | GSF Water Tiles | 30 m |
+| `data/input/lms/*.tif` | LCM Land Cover Tiles | |
+| `data/input/population_*.csv` | Facebook population maps | |
 
 ## Intermediary
 
